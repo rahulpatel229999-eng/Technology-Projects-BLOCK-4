@@ -3,37 +3,49 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: `Name A`, `Name B`, `Name C`
+- Group members: `Rahul patel`,
 - Roles (first half → second half):  
-  - Research Lead: `Name` → `Name`  
-  - Discussion Lead: `Name` → `Name`  
-  - Scribe & Synthesiser: `Name` → `Name`
+  - Research Lead: `Name`  - Rahul patel 
+  - Discussion Lead: `Name` → Rahul patel
+  - Scribe & Synthesiser: `Name` → Rahul patel
 
 ## 1) Case Summary (≤150 words)
-- **Case title:** `CASE-X`
-- **One-sentence summary:**  
+- **Case title:** CASE-3 - Smart Home Device Incident & Data Access 
+- **One-sentence summary:**  Smart - home manufacturer HomeSphere must decide wheather to give police 48 hours of encrypted customer audio logs, narrowly relevant snippet ,refuse following a residential burglary.
 - **Key context & facts (bullet points):**
-  - 
-  - 
+  - HomeSphere's voice - activated devices process audio locally and upload recordings to the cloud only upon wake -word detection .
+  - Engineers warn raw log disclosure sets a dangerous precedent, while the privacy team warns over disclosure violates data- minimization promises.
+  - HomeSphere's terms of service restrict log access to " service improvement and troubleshooting ," and the owner hesitate due to unrelated family conversations.
+  - Police submitted a seemingly valid legal request for 48 hours of pre-burglary audio logs to check for background noise or conversations.  
 
 ## 2) Stakeholders
 List primary and secondary stakeholders and their interests.
-- **Primary:** 
-- **Secondary:** 
+- **Primary:**
+- Device owner /Household Members ** Protect sensitive ,unrelated family conversation from exposure while resolving the bulglary.
+- Homesphere (legal,Privacy and engineering teams ):** comply with valid law enforcement orders without undermining user trust ,breaking ToS commmitments , or creating bulk surveillance precedents .
+- law enforcement : obtain probative audio evidence from before or during the break -in efficientlly and lawfully. 
+- **Secondary:**
+- Future smart home customers : Expect consistent privacy guarantees and minimal data collection in domestic spaces.
+- Regulators & courts : Enforcement data protection standards ,lawfull warrant scope , and proportional evidence request .
 
 ## 3) Issues Identified
-- **Legal** (e.g., data protection, discrimination, safety, IP):  
+- **Legal** (e.g., data protection, discrimination, safety, IP):
+- Lawfull basis and proportionality  : Wheather a 48 hour blanket request is overly broad compared to narrowly tailored warrant anchored to the bulglary timeframe 
+- Contractual  / ToS allingment : Reconciling terms of service promises ("service improvement and troubleshooting "only) with compulsary legal disclosure obligationns.
+- **Ethical** (e.g., fairness, autonomy, accountability, transparency):
+- Users autonomy & informed consent : Respecting the owner's hesitation and notifying them where legally permitted before exposing intimate home audio .
+- Data Minimization and trust : Avoiding unnecessary exposure of innocent third -party household conversation beyond the investigative purpose .
   - 
-- **Ethical** (e.g., fairness, autonomy, accountability, transparency):  
-  - 
-- **Social** (e.g., societal impact, accessibility, digital divide, public trust):  
-  - 
+- **Social** (e.g., societal impact, accessibility, digital divide, public trust):
+- Normalization of domestic surveillance :Preventing consumer smart home  device from becoming routine ,always- available police surveillance archives.
 
 ## 4) Evidence from Sources
 > Add brief notes + links. Prefer reputable sources (laws/regulations, ACM/IEEE codes, regulators, case law, academic articles, credible news).
-- **Laws/Regulation:**  
-  - 
-- **Professional codes (ACM/IEEE):**  
+- **Laws/Regulation:**
+- GDPR Art .5(1)(c) (Data minimisation) & Art. 6 : Requires personal data processing and disclosure to be strictly limited to what is necessary for a lawfull purpose .(https://gdpr-info.eu/art-5-gdpr/) 
+  - U.S. Fourth amendment /warrant particularity :Requires search warrants to describe with particularity the specific items /timeframe to be seized rather than enabling broad fishing expeditions.
+- **Professional codes (ACM/IEEE):**
+- ACM codes of ethics
   - 
 - **Similar cases / precedents:**  
   - 
