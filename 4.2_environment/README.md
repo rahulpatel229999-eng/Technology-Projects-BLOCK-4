@@ -12,16 +12,16 @@ First, choose:
 ---
 
 ## 1) Executive summary (≈150 words)
-*Give one‑sentence findings for (a) the data‑centre operator or (b) the digital platform. State the single most impactful improvement you recommend to each, with one reason why it would help.*
+*Data centers and digital platforms consume  significant amounts of electricity and water, creating environmental challenges through carbon emissions ,resource consumption and pressure on local electricity grids. The reports examine Google as data center operator and Youtube as a digital platform .Googles 2026 environmental reports shows that that its data center electricity demand continues to grow alongside and its expansion of artificial inteligents infrastructure  .In 2025 ,Google contracted more than 12GW of additinal clean energy and replenished approximately 78% of its fresh water consumption .Youtube relies on large scale data center infrastructure contain delivery network and users device to provide videos streaming .However ,alphabet does not publish a seprate ,complete carbon footprint for Youtube . 
 
 ---
 
-## 2) Case A — Data‑centre operator: <Operator name>
+## 2) Case A — Data‑centre operator: <Google >
 
 ### 2.1 What they report (energy, carbon by scope, water)
-*Bullet the most recent **quantitative** facts the operator discloses. Include any notes on Scope 1/2/3, renewable/clean‑power strategy, and **water** (e.g., WUE or water‑reduction initiatives). Each item should end with an inline citation link.*
+*Google publishes environmental information through its annual environmental report .its 2026 report provide data for the 2025 financial year.
 
-- Example: "Scope 2 (location‑based) trend in region X …" (source)
+- Example: Google reported that it contracted more than 12GW of new clean energy in 2025 ,through agreementsincluding  
 - Example: "Water reporting / WUE (if published) …" (source)
 
 ### 2.2 LB vs MB in practice (2–4 sentences)
